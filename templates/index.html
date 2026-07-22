@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App</title>
+    <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+    <div class="page-shell">
+        <header class="topbar">
+            <div>
+                <p class="label">Weekly forecast</p>
+                <h1>City weather preview</h1>
+            </div>
+            <div class="summary-card">
+                <p>Today</p>
+                <strong>24°C</strong>
+                <span>Sunny & Warm</span>
+            </div>
+        </header>
+
+        <main>
+            <div class="cards-grid">
+                {% for day in weather %}
+                <article class="day-card">
+                    <div class="day-header">
+                        <div>
+                            <h2>{{ day.day }}</h2>
+                            <p>{{ day.date }}</p>
+                        </div>
+                        <span class="day-pill">Forecast</span>
+                    </div>
+                    <div class="period-list">
+                        {% for period in day.periods %}
+                        <div class="period-row">
+                            <div class="period-icon">{{ period.icon }}</div>
+                            <div class="period-info">
+                                <span>{{ period.label }}</span>
+                                <p>{{ period.desc }}</p>
+                            </div>
+                            <strong>{{ period.temp }}</strong>
+                        </div>
+                        {% endfor %}
+                    </div>
+                </article>
+                {% endfor %}
+            </div>
+        </main>
+    </div>
+</body>
+</html>

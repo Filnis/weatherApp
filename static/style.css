@@ -1,0 +1,166 @@
+:root {
+    color-scheme: dark;
+    font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background: linear-gradient(160deg, #090c21 0%, #2b2f78 45%, #4c8fff 100%);
+    color: #eef2ff;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: radial-gradient(circle at top, rgba(255, 255, 255, 0.18), transparent 30%),
+        linear-gradient(160deg, #0c1031 15%, #25348f 55%, #3f89ff 100%);
+}
+
+.page-shell {
+    width: min(1200px, 100%);
+    margin: 0 auto;
+    padding: 36px 24px 48px;
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    align-items: flex-end;
+    margin-bottom: 32px;
+    flex-wrap: wrap;
+}
+
+.label {
+    margin: 0 0 8px;
+    color: #b7c2ff;
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+    font-size: 0.8rem;
+}
+
+.topbar h1 {
+    margin: 0;
+    font-size: clamp(2rem, 4vw, 3rem);
+    line-height: 1.05;
+}
+
+.summary-card {
+    min-width: 180px;
+    padding: 18px 20px;
+    border-radius: 24px;
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    backdrop-filter: blur(10px);
+}
+
+.summary-card p {
+    margin: 0 0 6px;
+    color: #d2d9ff;
+    font-size: 0.9rem;
+}
+
+.summary-card strong {
+    display: block;
+    font-size: 2rem;
+    margin-bottom: 4px;
+}
+
+.summary-card span {
+    color: #c9d2ff;
+    font-size: 0.95rem;
+}
+
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+}
+
+.day-card {
+    padding: 22px;
+    border-radius: 32px;
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.12);
+}
+
+.day-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.day-header h2 {
+    margin: 0;
+    font-size: 1.2rem;
+}
+
+.day-header p {
+    margin: 6px 0 0;
+    color: #c8d0ff;
+    font-size: 0.95rem;
+}
+
+.day-pill {
+    padding: 8px 12px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.12);
+    color: #edf2ff;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+}
+
+.period-list {
+    display: grid;
+    gap: 14px;
+}
+
+.period-row {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    gap: 14px;
+    align-items: center;
+    padding: 14px 16px;
+    border-radius: 18px;
+    background: rgba(255, 255, 255, 0.07);
+}
+
+.period-icon {
+    width: 46px;
+    height: 46px;
+    display: grid;
+    place-items: center;
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.16);
+    font-size: 1.25rem;
+}
+
+.period-info span {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+
+.period-info p {
+    margin: 0;
+    color: #d8ddff;
+    font-size: 0.9rem;
+}
+
+.period-row strong {
+    font-size: 1rem;
+}
+
+@media (max-width: 640px) {
+    .topbar {
+        align-items: stretch;
+    }
+
+    .summary-card {
+        width: 100%;
+    }
+}
